@@ -1,0 +1,16 @@
+[tool.poetry]
+name = "devmind"
+version = "0.1.0"
+description = "Project evolution and behavior analyzer"
+authors = ["DevMind Team"]
+
+[tool.poetry.dependencies]
+python = "^3.10"
+gitpython = "^3.1"
+networkx = "^3.0"
+pandas = "^2.0"
+streamlit = "^1.30"
+plotly = "^5.20"
+pyvis = "^0.3"
+rich = "^13.0"
+
